@@ -1,0 +1,17 @@
+{
+  "task_names": [
+    "agent_age_bucket",
+    "agent_rating_zscore",
+    "haversine_distance_km",
+    "order_hour_of_day",
+    "order_day_of_week",
+    "pickup_delay_minutes",
+    "delivery_speed_kmph",
+    "is_peak_hour",
+    "weather_traffic_interaction",
+    "vehicle_type_encoded",
+    "area_category_interaction",
+    "pickup_to_drop_latitude_diff",
+    "pickup_to_drop_longitude_diff"
+  ]
+}

@@ -1,0 +1,1 @@
+{"eval_parameters": {"eval_window": 40, "eval_stride": 5, "eval_percentile": 20.0, "target_col": "delivery_time_hours", "datetime_col": "order_date", "classification_threshold": -0.538234194358239, "contribution_flag": true}, "detection_parameters": {"tolerance": 17, "mode": "revalidation"}, "hyperparameters": {"n_estimators": 100, "max_samples": "auto", "random_state": 1}}

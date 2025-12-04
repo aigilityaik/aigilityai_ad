@@ -1,0 +1,18 @@
+{
+    "Order_ID": "order_id",
+    "Agent_Age": "agent_age",
+    "Agent_Rating": "agent_rating",
+    "Store_Latitude": "store_latitude",
+    "Store_Longitude": "store_longitude",
+    "Drop_Latitude": "drop_latitude",
+    "Drop_Longitude": "drop_longitude",
+    "Order_Date": "order_date",
+    "Order_Time": "order_time",
+    "Pickup_Time": "pickup_time",
+    "Weather": "weather",
+    "Traffic": "traffic",
+    "Vehicle": "vehicle",
+    "Area": "area",
+    "Delivery_Time (hours)": "delivery_time_hours",
+    "Category": "category"
+}

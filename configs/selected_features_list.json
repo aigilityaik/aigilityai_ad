@@ -1,0 +1,12 @@
+{
+    "selected_features": [
+        "delivery_speed_kmph",
+        "area_category_interaction",
+        "weather_traffic_interaction",
+        "haversine_distance_km",
+        "agent_rating_zscore",
+        "agent_age",
+        "order_hour_of_day",
+        "delivery_time_hours"
+    ]
+}

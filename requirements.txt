@@ -1,0 +1,12 @@
+Flask
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.5
+seaborn==0.13.2
+plotly==6.3.0
+numpy==1.26.4
+scipy==1.11.4
+shap==0.48.0
+numba==0.62.0
+requests
+geopy==2.4.1
